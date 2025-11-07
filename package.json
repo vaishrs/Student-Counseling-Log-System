@@ -1,0 +1,18 @@
+{
+  "name": "student1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chart.js": "^4.4.6",
+    "express": "^4.21.1",
+    "react-chartjs-2": "^5.2.0",
+    "recharts": "^2.13.3"
+  }
+}
